@@ -9,12 +9,12 @@ experiments by incorporating various software tools into functional workflows us
 
 # Tutorial
 
-**CWL_HTS_pipelines wiki** contains a step-by-step tutorial explaining the purpose and functionality of each stage and for each CWL pipeline, based on: 
+**CWL_HTS_pipelines wiki** contains a step-by-step tutorial explaining for each CWL pipeline the purpose and functionality of each stage, based on: 
 
-- the main CWL workflow file, which is available for each pipeline within the `/workflows` folder
-- a pre-configured YAML template, which is available for each pipeline within the `/yaml_files` folder
+- the main CWL workflow file (used to execute the pipeline), which is available for each pipeline within the `/workflows` folder
+- a pre-configured YAML template (used to set the parameters for the main CWL workflow), which is available for each pipeline within the `/yaml_files` folder
 
-CWL and YAML files constitute open templates that allow for modifications to suit the custom needs of every analysis in various ways, such as integrating additional software tools or specifying more parameters. However, this tutorial **is not meant as an introduction to CWL** and for those with no experience the [CWL user guide](https://www.commonwl.org/user_guide/) is recommended as a starting point.
+CWL and YAML files constitute open templates that allow for modifications to suit the custom needs of every analysis in various ways, such as integrating additional software tools, specifying more parameters or removing completely undesired parts of the analysis. However, this tutorial **is not meant as an introduction to CWL** and for those with no experience the [CWL user guide](https://www.commonwl.org/user_guide/) is recommended as a starting point.
 
 # Setup
 
@@ -78,8 +78,3 @@ These parameters can be specified within each YAML template by setting ``file_sp
 
 - Chapman, B. et al. (2016) Common Workflow Language, v1.0. Edited by P. Amstutz, M.R. Crusoe, and N. Tijanić. United States: figshare. Available at: https://doi.org/10.6084/m9.figshare.3115156.v2.
 - Merkel, D. (2014) ‘Docker: lightweight linux containers for consistent development and deployment’, Linux journal, 2014(239), p. 2.
-
-
-
-
-
